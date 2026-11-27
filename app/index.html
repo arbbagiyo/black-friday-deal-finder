@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealScope — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="40 real Black Friday 2026 deals, price-checked by hand, each with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <p class="brand"><span class="brand-mark" aria-hidden="true">◎</span> DealScope</p>
+    <p class="tagline">Black Friday 2026 deals, checked by hand — and graded honestly.</p>
+    <p class="head-stats" id="head-stats">40 deals · 14 stores · every price checked 27 Nov 2026</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Search and filters">
+    <div class="search-row">
+      <label class="search-box">
+        <span class="sr-only">Search deals</span>
+        <input id="search" type="search" placeholder="Search products, brands, stores…" autocomplete="off">
+      </label>
+      <label class="ctl"><span>Sort</span>
+        <select id="filter-sort">
+          <option value="score">Best score first</option>
+          <option value="discount">Biggest discount %</option>
+          <option value="savings">Most dollars saved</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+        </select>
+      </label>
+    </div>
+    <div class="filter-row">
+      <label class="ctl"><span>Category</span><select id="filter-category"></select></label>
+      <label class="ctl"><span>Store</span><select id="filter-store"></select></label>
+      <label class="ctl"><span>Verdict</span><select id="filter-verdict"></select></label>
+      <label class="ctl"><span>Min. discount</span>
+        <select id="filter-discount">
+          <option value="0">Any</option>
+          <option value="25">25%+</option>
+          <option value="40">40%+</option>
+          <option value="50">50%+</option>
+          <option value="60">60%+</option>
+        </select>
+      </label>
+      <button id="filter-reset" type="button">Reset</button>
+    </div>
+    <p id="result-count" class="result-count" role="status"></p>
+  </section>
+
+  <section id="picks" class="picks" aria-label="Best of the board"></section>
+  <section id="board" class="board" aria-label="All deals"></section>
+  <section id="detail" class="detail-wrap" hidden></section>
+
+  <section class="how">
+    <h2>How DealScope checks a deal</h2>
+    <ol>
+      <li><strong>We read the price where it lives.</strong> Every price here was read on 27 November 2026 at the store itself or in a deals source that names the store — each card says where.</li>
+      <li><strong>We grade the cut, not the headline.</strong> A "68% off" sticker means nothing if the "was" price was invented for the sale. Our verdict — New low, Strong price, Routine sale, or Inflated list price — comes with its evidence.</li>
+      <li><strong>We compare stores.</strong> When the same product sells at several stores, we list every checked price so the cheapest one is obvious.</li>
+    </ol>
+    <p class="fineprint">Prices were checked 27 Nov 2026, 18:16 UTC and can change or sell out; the store page always has the final word. DealScope is an independent finder — no store paid to be listed, and the verdicts are ours.</p>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>DealScope · Black Friday &amp; Cyber Monday 2026 · Prices checked 27 Nov 2026</p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
